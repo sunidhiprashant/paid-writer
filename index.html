@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Paid Writer – Rajvardhan</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    .card {
+        background: #ffffff;
+        border-radius: 15px;
+        padding: 30px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    .logo {
+        width: 200px;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    h1 {
+        color: #0d47a1;
+        margin-bottom: 5px;
+    }
+
+    h3 {
+        color: #555;
+        margin-top: 0;
+    }
+
+    .info {
+        margin: 20px 0;
+        line-height: 1.8;
+        font-size: 16px;
+    }
+
+    .info span {
+        font-weight: bold;
+        color: #333;
+    }
+
+    .price-box {
+        margin-top: 30px;
+        padding: 20px;
+        background: #f1f8ff;
+        border-radius: 10px;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        font-size: 16px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+    }
+
+    .total {
+        margin-top: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #1b5e20;
+    }
+
+    .terms {
+        margin-top: 30px;
+        background: #fff8e1;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    ul {
+        padding-left: 20px;
+    }
+
+    li {
+        margin-bottom: 10px;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 20px;
+        color: #777;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="header">
+            <!-- Replace logo.png with your actual logo file -->
+            <img src="logo.png" alt="Logo" class="logo">
+            <h1>Paid Writer</h1>
+            <h3>Professional Writing Services</h3>
+        </div>
+
+        <div class="info">
+            <p><span>Name:</span> Rajvardhan</p>
+            <p><span>Mobile Number:</span> 7058724033</p>
+            <p><span>Instagram ID:</span> M_1_cr</p>
+        </div>
+
+        <div class="price-box">
+            <h3>💰 Price Calculator</h3>
+            <label>Enter Number of Pages:</label>
+            <input type="number" id="pages" placeholder="Enter pages" oninput="calculatePrice()">
+            <div class="total" id="totalPrice">Total Price: ₹0</div>
+        </div>
+
+        <div class="terms">
+            <h3>📜 Terms & Conditions</h3>
+            <ul>
+                <li>Customer has to provide writing material.</li>
+                <li>Exact submission date will be informed by the customer.</li>
+                <li>If the work is cancelled due to any issue but work is completed, customer has to pay full amount of that work.</li>
+                <li>Customer has to visit the writer. Writer will not go to customer location for giving completed work.</li>
+            </ul>
+        </div>
+
+        <footer>
+            © 2025 Paid Writer – Rajvardhan
+        </footer>
+
+    </div>
+</div>
+
+<script>
+function calculatePrice() {
+    let pages = document.getElementById("pages").value;
+    let price = 0;
+
+    if (pages > 0 && pages <= 50) {
+        price = pages * 7;
+    } else if (pages > 50) {
+        price = pages * 6;
+    }
+
+    document.getElementById("totalPrice").innerText =
+        "Total Price: ₹" + price;
+}
+</script>
+
+</body>
+</html>
