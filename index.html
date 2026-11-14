@@ -62,6 +62,10 @@
         border-radius: 10px;
     }
 
+    input, select, textarea {
+        box-sizing: border-box;
+    }
+
     input {
         width: 100%;
         padding: 10px;
@@ -137,8 +141,39 @@
             </ul>
         </div>
 
+        <section id="customer-reviews" style="max-width:500px;margin:30px auto;padding:20px;text-align:center;border:1px solid #ddd;border-radius:15px;font-family:Arial;">
+            <h2>⭐ Customer Reviews</h2>
+            <p>Share your experience with Paid Writer</p>
+
+            <form action="https://docs.google.com/forms/d/e/1FAIpQLSeIUvxLLBpbsJ1p_NMkNE3uy6YMA_i2e5fLKmjxv9yH2UVEXg/formResponse" method="POST" target="_blank">
+                <input name="entry.408432023"
+                    placeholder="Your Name" required
+                    style="width:90%;padding:12px;margin:8px;border-radius:8px;border:1px solid #ccc;">
+
+                <select name="entry.837216460" required
+                    style="width:90%;padding:12px;margin:8px;border-radius:8px;border:1px solid #ccc;font-size:16px;">
+                    <option value="">Select Star Rating</option>
+                    <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                    <option value="4">⭐⭐⭐⭐ Very Good</option>
+                    <option value="3">⭐⭐⭐ Good</option>
+                    <option value="2">⭐⭐ Average</option>
+                    <option value="1">⭐ Poor</option>
+                </select>
+
+                <textarea name="entry.285849916"
+                    placeholder="Write your feedback..."
+                    required style="width:90%;padding:12px;margin:8px;border-radius:8px;border:1px solid #ccc;font-family:Arial;"></textarea>
+
+                <br>
+                <button type="submit"
+                    style="background:#1877f2;color:white;padding:12px 25px;border:0;border-radius:8px;font-size:16px;cursor:pointer;margin-top:10px;">
+                    Submit Review
+                </button>
+            </form>
+        </section>
+
         <footer>
-            © 2025 Paid Writer – Rajvardhan
+            © 2026 Paid Writer – Rajvardhan
         </footer>
 
     </div>
